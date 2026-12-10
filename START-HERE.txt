@@ -1,0 +1,56 @@
+DHRUMIL & DARSHITA — WEDDING INVITATION STARTER
+
+WHAT IS INCLUDED
+- One mobile-friendly website.
+- Animated envelope opening.
+- Countdown to 20 January 2027.
+- English / Gujarati text toggle.
+- Five invitation versions selected by URL:
+    ?invite=family
+    ?invite=mehendi
+    ?invite=dandiya
+    ?invite=haldi
+    ?invite=wedding
+- Event details appear only for the selected invitation category.
+- Wedding venue directions for versions that include the wedding day.
+- Share button.
+
+BEFORE PUBLISHING
+1. Open config.js in a text editor.
+2. Check all function names, descriptions, dates and times.
+3. Add exact timings and private locations only after the family confirms them.
+4. Replace the couple photo: add your photo to the assets folder and name it couple.jpg.
+5. Do not add a guest list, phone numbers, or private family addresses to this public website.
+
+IMPORTANT
+- This first version uses five group invitation links. Anyone with a link can forward it; it is not password protection.
+- The website does not yet collect centralised RSVP responses. Add a Google Form link after creating a form, or configure an organiser WhatsApp number in config.js.
+- Music is intentionally not embedded until you have a track you are allowed to use.
+- Event timings and some addresses are intentionally marked as to be confirmed. Do not send until these have been checked.
+
+LOCAL PREVIEW
+Open index.html in Chrome. Use these examples:
+index.html?invite=family
+index.html?invite=mehendi
+index.html?invite=dandiya
+index.html?invite=haldi
+index.html?invite=wedding
+
+PUBLISH FOR FREE WITH GITHUB PAGES
+1. Sign in at https://github.com.
+2. Create a NEW PUBLIC repository named dhrumil-darshita-invitation.
+3. Unzip this folder on your computer. Upload the FILES inside this folder (index.html, style.css, config.js, script.js, START-HERE.txt, and the assets folder) to the repository root. Do not upload only the ZIP file.
+4. Open repository Settings → Pages.
+5. Under Build and deployment, choose Deploy from a branch.
+6. Select branch main and folder /(root), then Save.
+7. Wait for GitHub Pages to publish. It will show the website address in Settings → Pages.
+8. Open that URL on your phone and test all five invitation links.
+
+Your final group links will look like:
+https://YOUR-GITHUB-USERNAME.github.io/dhrumil-darshita-invitation/?invite=family
+https://YOUR-GITHUB-USERNAME.github.io/dhrumil-darshita-invitation/?invite=mehendi
+https://YOUR-GITHUB-USERNAME.github.io/dhrumil-darshita-invitation/?invite=dandiya
+https://YOUR-GITHUB-USERNAME.github.io/dhrumil-darshita-invitation/?invite=haldi
+https://YOUR-GITHUB-USERNAME.github.io/dhrumil-darshita-invitation/?invite=wedding
+
+GitHub Pages is available for public repositories on GitHub Free. The repository and the website files are public. Keep private guest data outside it.
