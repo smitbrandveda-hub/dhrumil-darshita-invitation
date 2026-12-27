@@ -199,3 +199,35 @@ html[lang="gu"] .detail-pill {
   object-fit: cover;
   object-position: center 40%;
 }
+
+
+/* Consistent Gujarati glyph support throughout the invitation */
+html[lang="gu"] [data-en][data-gu],
+html[lang="gu"] .script-kicker,
+html[lang="gu"] .cover-gujarati,
+html[lang="gu"] .chapter-title,
+html[lang="gu"] .chapter-gujarati,
+html[lang="gu"] .chapter-description,
+html[lang="gu"] .chapter-venue,
+html[lang="gu"] .venue-address,
+html[lang="gu"] .venue-note,
+html[lang="gu"] .section-description,
+html[lang="gu"] .welcome-copy,
+html[lang="gu"] .hero-subtitle,
+html[lang="gu"] .closing-section > p {
+  font-family: "Noto Sans Gujarati", "Nirmala UI", sans-serif;
+  letter-spacing: 0;
+}
+html[lang="gu"] .script-kicker { font-size: 18px; line-height: 1.65; }
+html[lang="gu"] .hero-subtitle { font-size: 17px; }
+html[lang="gu"] .chapter-title { font-size: clamp(23px, 3vw, 32px); line-height: 1.45; }
+html[lang="gu"] .chapter-description,
+html[lang="gu"] .chapter-venue,
+html[lang="gu"] .welcome-copy { line-height: 1.8; }
+html[lang="gu"] .chapter-number,
+html[lang="gu"] .chapter-art-label,
+html[lang="gu"] .detail-pill,
+html[lang="gu"] .brand-caption,
+html[lang="gu"] .date-year { letter-spacing: 0; text-transform: none; }
+html[lang="gu"] .date-overline,
+html[lang="gu"] .countdown-title { letter-spacing: 0; }
