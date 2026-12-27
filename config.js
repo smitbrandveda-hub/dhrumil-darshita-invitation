@@ -11,7 +11,7 @@ window.WEDDING_CONFIG = {
   displayDate: "16–20 January 2027",
   generalVenue: "Karan Party Plot, New 150 Feet Ring Road, Rajkot, Gujarat",
   mapUrl: "https://www.google.com/maps/search/?api=1&query=Karan+Party+Plot+New+150+Feet+Ring+Road+Rajkot+Gujarat+India",
-  lookupEndpoint: "",
+  lookupEndpoint: "https://script.google.com/macros/s/AKfycbwlqsfYKlKAk51uaM5D70Rma6VqpH3-6advgYUAj027o4MHqHIczLGyzCJnjmjOXbtR/exec",
   allocationGroups: {
     lagan: { title: "Lagan Avetiyarea", events: ["lagan"] },
     ganeshLapsi: { title: "Ganesh Ni Lapsi", events: ["mandap-muhurat", "ganesh-lapsi"] },
