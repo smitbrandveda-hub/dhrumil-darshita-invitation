@@ -205,7 +205,12 @@
 
   function applyLanguage() {
     document.querySelectorAll('[data-en][data-gu]').forEach((element) => {
-      element.textContent = gujaratiMode ? element.dataset.gu : element.dataset.en;
+      const translated = gujaratiMode ? element.dataset.gu : element.dataset.en;
+      if (element.dataset.html === 'true') {
+        element.innerHTML = translated;
+      } else {
+        element.textContent = translated;
+      }
     });
     $('languageToggle').innerHTML = gujaratiMode
       ? 'EN <span>·</span> ગુજરાતી'
@@ -312,10 +317,14 @@
     const hours = Math.floor(diff / 3600000); diff %= 3600000;
     const minutes = Math.floor(diff / 60000);
     const seconds = Math.floor((diff % 60000) / 1000);
-    $('days').textContent = String(days).padStart(2, '0');
-    $('hours').textContent = String(hours).padStart(2, '0');
-    $('minutes').textContent = String(minutes).padStart(2, '0');
-    $('seconds').textContent = String(seconds).padStart(2, '0');
+    const localizeNumber = (value) => {
+      const padded = String(value).padStart(2, '0');
+      return gujaratiMode ? toGujaratiDigits(padded) : padded;
+    };
+    $('days').textContent = localizeNumber(days);
+    $('hours').textContent = localizeNumber(hours);
+    $('minutes').textContent = localizeNumber(minutes);
+    $('seconds').textContent = localizeNumber(seconds);
   }
   tick();
   setInterval(tick, 1000);
